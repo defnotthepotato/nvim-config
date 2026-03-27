@@ -45,3 +45,10 @@ vim.lsp.enable({
     'phpactor',
 })
 --vim.lsp.enable('intelephense')
+--
+--
+--LSP KEYBINDS
+--
+--NVIM ACTIONS gra
+--GO TO DEFINTION CTRL ]
+--COME BACK FROM DEFINTION CTRL t
