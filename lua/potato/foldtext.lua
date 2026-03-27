@@ -1,0 +1,2 @@
+--vim.cmd('set foldmethod=indent')
+--vim.cmd('set foldcolumn=1')

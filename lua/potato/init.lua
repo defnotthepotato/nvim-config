@@ -1,0 +1,5 @@
+require("potato.remap")
+require("potato.lazy")
+require("potato.set")
+require("potato.xclip")
+require("potato.foldtext")
