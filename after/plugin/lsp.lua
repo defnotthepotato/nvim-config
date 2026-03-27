@@ -37,9 +37,6 @@ vim.diagnostic.config({
     severity_sort = true,
 })
 
-vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition());
-
-
 vim.lsp.enable({
     'superhtml',
     'lua_ls',
